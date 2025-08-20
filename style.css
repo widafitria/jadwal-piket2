@@ -1,0 +1,56 @@
+:root {
+  --bg-grid:#cfe1f1;
+  --paper:#ffffff;
+  --text:#3b2f2f;
+  --accent:#ff8aa1;
+  --senin:#fde9c9;
+  --selasa:#ffd9e2;
+  --rabu:#cfe0f5;
+  --kamis:#ffd2c6;
+  --jumat:#cbe0ea;
+  --sabtu:#bfe2e0;
+  --catatan:#fde9c9;
+}
+
+/* Background kotak */
+body {
+  margin:0;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0) 24px, rgba(0,0,0,.06) 25px),
+    linear-gradient(180deg, rgba(0,0,0,0) 24px, rgba(0,0,0,.06) 25px);
+  background-size:25px 25px;
+  background-color:var(--bg-grid);
+  font-family:"Inter", Arial, sans-serif;
+  color:var(--text);
+}
+
+.wrap { max-width:1000px; margin:40px auto; padding:24px; }
+.paper { background:var(--paper); border-radius:28px; padding:32px; box-shadow:0 8px 30px rgba(0,0,0,.08); position:relative; }
+.sun{position:absolute; left:-8px; top:-12px; width:70px; height:70px; background:#ffd56a; border-radius:50%; box-shadow:0 0 0 8px #ffe7a6;}
+.pin{position:absolute; right:-10px; top:-6px; width:70px; height:46px; background:#9fd0ff; border-radius:18px; transform:rotate(6deg);}
+h1{text-align:center; font-family:"Fredoka", sans-serif; font-size:36px; margin:0;}
+.squiggle{height:12px; margin:10px auto 18px; width:260px; background:repeating-linear-gradient(90deg, #f4a261 0 18px, transparent 18px 28px);}
+
+.grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:18px;}
+@media (max-width: 860px){ .grid{grid-template-columns: 1fr 1fr;} }
+@media (max-width: 560px){ .grid{grid-template-columns: 1fr;} }
+
+.card{border-radius:22px; padding:18px; min-height:140px;}
+.day{font-family:"Fredoka"; font-weight:bold; font-size:18px; margin-bottom:8px; display:flex; align-items:center; gap:8px;}
+.heart{width:12px; height:12px; background:var(--accent); transform:rotate(45deg); border-radius:2px; position:relative;}
+.heart:before,.heart:after{content:""; position:absolute; width:12px; height:12px; background:var(--accent); border-radius:50%;}
+.heart:before{left:-6px;} .heart:after{top:-6px;}
+
+ul{margin:0; padding-left:18px; line-height:1.6;}
+
+.note{margin-top:20px; background:var(--catatan); border-radius:26px; min-height:150px; padding:18px;}
+.note h2{margin:0 0 8px;}
+.stickers{margin-top:10px; display:flex; gap:10px;}
+.st{width:22px; height:22px; border-radius:7px; background:#fff; box-shadow:0 2px 0 rgba(0,0,0,.1) inset;}
+
+.senin{background:var(--senin);}
+.selasa{background:var(--selasa);}
+.rabu{background:var(--rabu);}
+.kamis{background:var(--kamis);}
+.jumat{background:var(--jumat);}
+.sabtu{background:var(--sabtu);}
